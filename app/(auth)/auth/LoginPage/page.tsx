@@ -29,7 +29,6 @@ export default function LoginPage() {
       } else {
         const data = await res.json();
         setError(data.error);
-        setLoading(false);
       }
     } catch {
       setError("Could not reach server! Check your connection");

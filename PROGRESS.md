@@ -115,3 +115,8 @@ Let admins manage users, jobs, and companies
 - Jobs Page
 - Job/id Page
 - Login Page
+
+
+# SHORTCUTS
+- Fold CTRL + K, CTRL + 0
+- Fold CTRL + K, CTRL + J
